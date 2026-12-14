@@ -1,0 +1,33 @@
+# أسرار ومفاتيح محلية
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# ملفات الوسائط الخاصة والمخرجات
+media/raw/
+media/exports/
+output/
+cache/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# نماذج الذكاء الاصطناعي الكبيرة
+models/
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
